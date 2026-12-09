@@ -1,0 +1,23 @@
+============================================================
+        PACK DE LETRAS RECORTADAS — nando.mp4
+============================================================
+Nome do Pack:         Colagem como terapia
+Pasta para o GitHub:  pack_colagem_como_terapia
+Nome do Criador:      Roldão Aguiar
+E-mail:               roldao2204@gmail.com
+Instagram / TikTok:   @roldo.com.br
+Data de Geração:      09/12/2026, 15:19:19
+Total de Recortes:    283 arquivos PNG (500x500 px)
+============================================================
+
+Envie este arquivo .ZIP para: nandomp4letras@gmail.com
+
+------------------------------------------------------------
+BLOCO PRONTO PARA O GERADOR (CONFIG_ACERVO / catalogo.json):
+------------------------------------------------------------
+pack_colagem_como_terapia: {
+    nome: "Colagem como terapia (@roldo.com.br)",
+    urlBase: "https://raw.githubusercontent.com/fernandochueire/letras_recortadas/main/pack_colagem_como_terapia/",
+    fallbackUrlBase: "https://raw.githubusercontent.com/fernandochueire/letras_recortadas/main/",
+    mapaDeLetras: {"0":3,"1":7,"2":6,"3":3,"4":4,"5":2,"6":2,"7":1,"8":1,"9":2,"A":18,"B":6,"C":5,"D":12,"E":14,"F":9,"G":4,"H":5,"I":7,"J":5,"K":6,"L":5,"M":12,"N":10,"O":11,"P":6,"Q":3,"R":15,"S":11,"T":8,"U":13,"V":8,"W":1,"X":2,"Y":2,"Z":3,"Á":2,"À":1,"Ã":5,"Â":4,"É":4,"Ê":5,"Í":4,"Ó":4,"Õ":2,"Ô":2,"Ú":2,"Ç":3,"!":5,"?":5,".":1,",":2}
+}
